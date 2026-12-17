@@ -1,97 +1,293 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume &amp; Contact — Michael Ovbey III</title>
-  <meta name="description" content="Download Michael Ovbey III's resume and get in touch. AWS-certified technical professional open to cloud support, implementation, solutions, and SaaS sales roles in Atlanta or remote.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Resume &amp; Contact — Michael Ovbey III">
-  <meta property="og:description" content="Download my resume and get in touch. AWS-certified technical professional open to cloud support, implementation, solutions, and SaaS sales roles in Atlanta or remote.">
-  <meta property="og:image" content="https://michaelovbey.com/assets/headshot.jpg">
-  <meta property="og:url" content="https://michaelovbey.com/contact.html">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
-
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">MO</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="technical.html">Technical Projects</a>
-        <a href="customer-sales.html">Customer &amp; Sales</a>
-        <a href="about.html">About</a>
-        <a href="contact.html" class="active">Resume / Contact</a>
-        <a href="assets/Michael-Ovbey-Resume.pdf" class="nav-resume" download><i class="fas fa-download"></i> Resume</a>
-      </div>
-      <button class="nav-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
-    </div>
-  </nav>
-
-  <section class="page-header">
-    <h1><i class="fas fa-paper-plane"></i> Resume &amp; Contact</h1>
-    <p>The fastest ways to reach me</p>
-  </section>
-
-  <section class="page-section">
-    <div class="container">
-
-      <!-- CURRENTLY TARGETING -->
-      <div class="about-card">
-        <p><strong style="color:#fff;">Currently targeting:</strong> Cloud Support &bull; Implementation &bull; Solutions &bull; SDR/BDR<br>
-        <strong style="color:#fff;">Location:</strong> Atlanta / Alpharetta / Roswell / Remote &mdash; open to hybrid, onsite, and remote opportunities.</p>
-      </div>
-
-      <!-- RESUME DOWNLOAD -->
-      <div class="hero-cta" style="justify-content:flex-start; margin:1.5rem 0;">
-        <a href="assets/Michael-Ovbey-Resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume (PDF)</a>
-      </div>
-
-      <!-- CONTACT GRID -->
-      <h2 class="section-title"><i class="fas fa-address-card"></i> Get in Touch</h2>
-      <div class="link-grid">
-        <a href="mailto:michaelovbey@gmail.com" class="link-card">
-          <i class="fas fa-envelope"></i>
-          <strong>Email</strong>
-          <span>michaelovbey@gmail.com</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact &amp; Résumé | Michael Ovbey III</title>
+    <meta
+      name="description"
+      content="Contact Michael about cloud support, implementation, and solutions engineering roles in Atlanta or remotely."
+    />
+    <meta name="author" content="Michael Ovbey III" />
+    <meta name="theme-color" content="#080f1e" />
+    <link rel="canonical" href="https://michaelovbey.com/contact.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact &amp; Résumé | Michael Ovbey III" />
+    <meta
+      property="og:description"
+      content="Contact Michael about cloud support, implementation, and solutions engineering roles in Atlanta or remotely."
+    />
+    <meta property="og:image" content="https://michaelovbey.com/assets/michael-ovbey.png" />
+    <meta property="og:image:alt" content="Portrait of Michael Ovbey III" />
+    <meta property="og:url" content="https://michaelovbey.com/contact.html" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/nav.js"></script>
+    <script defer src="js/counter.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="index.html" aria-label="Michael Ovbey III home">MO</a>
+        <button class="toggle" aria-expanded="false" aria-controls="links" aria-label="Menu">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+        <div id="links">
+          <a href="index.html">Home</a>
+          <a href="technical.html">Projects</a>
+          <a href="customer-sales.html">Customer &amp; Sales</a>
+          <details>
+            <summary>
+              About
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="about.html">About me</a>
+              <a href="experience.html">Experience</a>
+              <a href="skills.html">Skills</a>
+              <a href="certifications.html">Certifications</a>
+            </div>
+          </details>
+        </div>
+        <a class="btn contact" href="contact.html">
+          Get in touch
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
         </a>
-        <a href="tel:770-547-9639" class="link-card">
-          <i class="fas fa-phone"></i>
-          <strong>Phone</strong>
-          <span>770-547-9639</span>
-        </a>
-        <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3" target="_blank" rel="noopener" class="link-card">
-          <i class="fab fa-linkedin"></i>
-          <strong>LinkedIn</strong>
-          <span>michael-ovbey-iii</span>
-        </a>
-        <a href="https://github.com/Movbey" target="_blank" rel="noopener" class="link-card">
-          <i class="fab fa-github"></i>
-          <strong>GitHub</strong>
-          <span>github.com/Movbey</span>
-        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="intro">
+        <div class="wrap">
+          <span class="eyebrow">Contact</span>
+          <h1>Get in touch</h1>
+          <p>
+            I’m open to cloud support, implementation, and solutions engineering roles. I’m based near
+            Alpharetta and Roswell, and available for onsite, hybrid, or remote work.
+          </p>
+        </div>
       </div>
-
-      <p class="lane-intro" style="margin-top:1.5rem;"><i class="fas fa-location-dot"></i> Based in the Atlanta metro area (Alpharetta / Roswell) &mdash; happy to talk about onsite, hybrid, or remote roles.</p>
-
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <p class="visitor-count"><i class="fas fa-eye"></i> <span id="visitor-count">...</span> visitors</p>
-      <p>Built with <i class="fab fa-aws"></i> AWS &middot; S3 &middot; CloudFront &middot; Lambda &middot; DynamoDB &middot; Terraform</p>
-    </div>
-  </footer>
-
-  <script src="js/counter.js"></script>
-  <script src="js/nav.js"></script>
-</body>
+      <div class="wrap block">
+        <div class="grid contacts">
+          <a href="mailto:michaelovbey@gmail.com">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-1 2 9 6 9-6" />
+            </svg>
+            <div>
+              <h2>Email</h2>
+              <span>michaelovbey@gmail.com</span>
+            </div>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1ZM5 9v10h3V9ZM6.5 4.4a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6ZM10 9v10h3v-5.3c0-2.8 3.5-3 3.5 0V19h3v-6c0-4.5-4.4-5.2-6.5-2.6V9Z"
+              />
+            </svg>
+            <div>
+              <h2>LinkedIn</h2>
+              <span>Michael Ovbey III</span>
+            </div>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+          <a href="https://github.com/Movbey">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.11.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"
+              />
+            </svg>
+            <div>
+              <h2>GitHub</h2>
+              <span>github.com/Movbey</span>
+            </div>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+          <a href="tel:+17705479639">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m7 3 3 5-2 2q2 4 6 6l2-2 5 3v3q-1 2-5 1Q5 18 3 7 2 3 4 3Z" />
+            </svg>
+            <div>
+              <h2>Phone</h2>
+              <span>770-547-9639</span>
+            </div>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+        </div>
+        <div class="actions">
+          <a class="btn" href="assets/Michael-Ovbey-Resume.pdf" download>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3" />
+            </svg>
+            Download résumé
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>Michael Ovbey III</strong>
+          <a href="mailto:michaelovbey@gmail.com">michaelovbey@gmail.com</a>
+        </div>
+        <div class="social">
+          <a href="https://github.com/Movbey" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.11.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"
+              />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1ZM5 9v10h3V9ZM6.5 4.4a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6ZM10 9v10h3v-5.3c0-2.8 3.5-3 3.5 0V19h3v-6c0-4.5-4.4-5.2-6.5-2.6V9Z"
+              />
+            </svg>
+          </a>
+          <a href="mailto:michaelovbey@gmail.com" aria-label="Email Michael">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-1 2 9 6 9-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="wrap base">
+        <a href="technical.html#cloud-resume">
+          How I built this site on AWS
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 12h16m-7-7 7 7-7 7" />
+          </svg>
+        </a>
+        <span hidden>
+          <span id="visitor-count"></span>
+          visits
+        </span>
+      </div>
+    </footer>
+  </body>
 </html>

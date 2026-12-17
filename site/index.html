@@ -1,242 +1,526 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Michael Ovbey III — AWS-Certified Technical Professional | Cloud, Customer Solutions &amp; SaaS Sales</title>
-  <meta name="description" content="AWS-certified technical professional in the Atlanta area. Hands-on AWS and Linux experience combined with customer-facing, sales, and growth experience. Seeking cloud support, implementation, solutions, or technology sales roles in Atlanta or remotely.">
-  <meta name="author" content="Michael Ovbey III">
-  <meta name="keywords" content="AWS, Cloud Support, Solutions Engineer, Implementation Specialist, Customer Success, SDR, BDR, SaaS Sales, EC2, S3, IAM, VPC, Linux, Terraform, Atlanta">
-
-  <!-- Open Graph / social preview -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Michael Ovbey III — Cloud, Customer Solutions &amp; SaaS Sales">
-  <meta property="og:description" content="AWS-certified technical professional combining hands-on cloud &amp; Linux experience with customer-facing and sales experience. Open to cloud support, implementation, solutions, and technology sales roles.">
-  <meta property="og:image" content="https://michaelovbey.com/assets/headshot.jpg">
-  <meta property="og:url" content="https://michaelovbey.com/">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
-
-  <!-- NAV -->
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">MO</a>
-      <div class="nav-links">
-        <a href="index.html" class="active">Home</a>
-        <a href="technical.html">Technical Projects</a>
-        <a href="customer-sales.html">Customer &amp; Sales</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Resume / Contact</a>
-        <a href="assets/Michael-Ovbey-Resume.pdf" class="nav-resume" download><i class="fas fa-download"></i> Resume</a>
-      </div>
-      <button class="nav-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <img src="assets/headshot.jpg" alt="Portrait of Michael Ovbey III" class="avatar">
-      <h1>Michael Ovbey III</h1>
-      <p class="tagline">AWS-Certified Technical Professional | Cloud, Customer Solutions &amp; SaaS Sales</p>
-      <p class="hero-summary">Hands-on AWS and Linux experience combined with customer-facing, sales, and growth experience. Seeking cloud support, implementation, solutions, or technology sales roles in Atlanta or remotely.</p>
-
-      <div class="hero-cta">
-        <a href="assets/Michael-Ovbey-Resume.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume</a>
-        <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="https://github.com/Movbey" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
-        <a href="mailto:michaelovbey@gmail.com" class="btn btn-outline"><i class="fas fa-envelope"></i> Email</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CURRENTLY TARGETING -->
-  <section class="targeting-band">
-    <div class="container">
-      <div class="targeting-inner">
-        <div class="targeting-label"><i class="fas fa-bullseye"></i> Currently Targeting</div>
-        <div class="targeting-detail">
-          <span><i class="fas fa-location-dot"></i> Atlanta / Alpharetta / Roswell / Remote</span>
-          <span><i class="fas fa-briefcase"></i> Cloud Support &bull; Implementation &bull; Solutions &bull; SDR/BDR</span>
-          <span><i class="fas fa-circle-check"></i> Open to hybrid, onsite, and remote opportunities</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Michael Ovbey III | AWS Cloud Support &amp; Solutions Engineering</title>
+    <meta
+      name="description"
+      content="Atlanta-based AWS Certified Solutions Architect – Associate. Explore my cloud projects, customer service experience, and technical skills."
+    />
+    <meta name="author" content="Michael Ovbey III" />
+    <meta name="theme-color" content="#080f1e" />
+    <link rel="canonical" href="https://michaelovbey.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Michael Ovbey III | AWS Cloud Support &amp; Solutions Engineering" />
+    <meta
+      property="og:description"
+      content="Atlanta-based AWS Certified Solutions Architect – Associate. Explore my cloud projects, customer service experience, and technical skills."
+    />
+    <meta property="og:image" content="https://michaelovbey.com/assets/michael-ovbey.png" />
+    <meta property="og:image:alt" content="Portrait of Michael Ovbey III" />
+    <meta property="og:url" content="https://michaelovbey.com/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/nav.js"></script>
+    <script defer src="js/counter.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="index.html" aria-label="Michael Ovbey III home">MO</a>
+        <button class="toggle" aria-expanded="false" aria-controls="links" aria-label="Menu">
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+        <div id="links">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="technical.html">Projects</a>
+          <a href="customer-sales.html">Customer &amp; Sales</a>
+          <details>
+            <summary>
+              About
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="about.html">About me</a>
+              <a href="experience.html">Experience</a>
+              <a href="skills.html">Skills</a>
+              <a href="certifications.html">Certifications</a>
+            </div>
+          </details>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHERE I CAN ADD VALUE -->
-  <section class="page-section">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-layer-group"></i> Where I Can Add Value</h2>
-      <p class="lane-intro">My background intentionally spans three overlapping areas. I'm targeting roles where technology, communication, and business intersect.</p>
-
-      <div class="lane-grid">
-        <div class="lane-card">
-          <div class="lane-icon"><i class="fab fa-aws"></i></div>
-          <h3>Cloud &amp; AWS</h3>
-          <p>AWS infrastructure, Linux, networking, troubleshooting, documentation, cloud fundamentals, security, and deployment.</p>
-          <a href="technical.html" class="lane-link">View technical projects <i class="fas fa-arrow-right"></i></a>
-        </div>
-        <div class="lane-card">
-          <div class="lane-icon"><i class="fas fa-headset"></i></div>
-          <h3>Technical Customer Success</h3>
-          <p>Implementation, onboarding, technical support, customer communication, troubleshooting, problem solving, and solution discovery.</p>
-          <a href="customer-sales.html" class="lane-link">See client experience <i class="fas fa-arrow-right"></i></a>
-        </div>
-        <div class="lane-card">
-          <div class="lane-icon"><i class="fas fa-chart-line"></i></div>
-          <h3>Technology Sales</h3>
-          <p>Prospecting, discovery, CRM, outbound messaging, lead research, relationship building, and pipeline development.</p>
-          <a href="customer-sales.html#revenue" class="lane-link">See revenue &amp; growth work <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS (near top) -->
-  <section class="page-section alt">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-award"></i> AWS &amp; Professional Certifications</h2>
-      <div class="cert-grid">
-        <div class="cert-card">
-          <div class="cert-badge"><i class="fab fa-aws"></i></div>
-          <div class="cert-info">
-            <strong>AWS Certified Solutions Architect – Associate</strong>
-            <span class="cert-issuer">Amazon Web Services</span>
-            <span class="cert-date">April 2026</span>
-          </div>
-          <div class="cert-status earned"><i class="fas fa-check-circle"></i> Earned</div>
-        </div>
-        <div class="cert-card">
-          <div class="cert-badge"><i class="fab fa-aws"></i></div>
-          <div class="cert-info">
-            <strong>AWS Certified Cloud Practitioner</strong>
-            <span class="cert-issuer">Amazon Web Services</span>
-            <span class="cert-date">August 2023</span>
-          </div>
-          <div class="cert-status earned"><i class="fas fa-check-circle"></i> Earned</div>
-        </div>
-        <div class="cert-card">
-          <div class="cert-badge"><i class="fab fa-hubspot"></i></div>
-          <div class="cert-info">
-            <strong>Inbound Sales &amp; Sales Software Certified</strong>
-            <span class="cert-issuer">HubSpot Academy</span>
-            <span class="cert-date">July 2025</span>
-          </div>
-          <div class="cert-status earned"><i class="fas fa-check-circle"></i> Earned</div>
-        </div>
-        <div class="cert-card">
-          <div class="cert-badge"><img src="assets/anthropic-logo.svg" alt="Anthropic" class="cert-icon"></div>
-          <div class="cert-info">
-            <strong>AI Fluency: Framework &amp; Foundations</strong>
-            <span class="cert-issuer">Anthropic</span>
-            <span class="cert-date">June 2026</span>
-          </div>
-          <div class="cert-status earned"><i class="fas fa-check-circle"></i> Earned</div>
-        </div>
-      </div>
-      <p class="cert-more"><a href="certifications.html">View all certifications <i class="fas fa-arrow-right"></i></a></p>
-    </div>
-  </section>
-
-  <!-- FEATURED TECHNICAL PROJECTS -->
-  <section class="page-section">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-rocket"></i> Featured Technical Projects</h2>
-
-      <div class="feature-list">
-        <a href="technical.html#cloud-resume" class="feature-item">
-          <div class="feature-item-main">
-            <strong>Serverless Resume Website on AWS</strong>
-            <p>Full-stack serverless site: S3, CloudFront, Route 53, ACM, API Gateway, Lambda, DynamoDB &mdash; all defined in Terraform with GitHub Actions CI/CD.</p>
-            <div class="project-tech">
-              <span>AWS</span><span>S3</span><span>Lambda</span><span>DynamoDB</span><span>Terraform</span><span>CI/CD</span>
+        <a class="btn contact" href="contact.html">
+          Get in touch
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <div class="pitch">
+            <div class="status">
+              <span>Open to work</span>
+              <span>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                  />
+                </svg>
+                Atlanta, GA · Remote
+              </span>
+            </div>
+            <h1>Michael Ovbey III</h1>
+            <p class="role">AWS Certified Solutions Architect – Associate</p>
+            <p class="lead">
+              I build cloud tools and help people understand how they work. I’m looking for a role in cloud
+              support, implementation, or solutions engineering.
+            </p>
+            <div class="actions">
+              <a class="btn primary" href="#projects">
+                View projects
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 4v16m-7-7 7 7 7-7" />
+                </svg>
+              </a>
+              <a class="btn" href="assets/Michael-Ovbey-Resume.pdf" download>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3" />
+                </svg>
+                Download résumé
+              </a>
+            </div>
+            <div class="social">
+              <a href="https://github.com/Movbey" aria-label="GitHub">
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                >
+                  <path
+                    d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.11.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"
+                  />
+                </svg>
+              </a>
+              <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3" aria-label="LinkedIn">
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  fill-rule="evenodd"
+                >
+                  <path
+                    d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1ZM5 9v10h3V9ZM6.5 4.4a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6ZM10 9v10h3v-5.3c0-2.8 3.5-3 3.5 0V19h3v-6c0-4.5-4.4-5.2-6.5-2.6V9Z"
+                  />
+                </svg>
+              </a>
+              <a href="mailto:michaelovbey@gmail.com" aria-label="Email Michael">
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-1 2 9 6 9-6" />
+                </svg>
+              </a>
             </div>
           </div>
-          <i class="fas fa-arrow-right feature-arrow"></i>
-        </a>
-
-        <a href="technical.html#cost-optimizer" class="feature-item">
-          <div class="feature-item-main">
-            <strong>AWS Cost Optimizer (FinOps Tool)</strong>
-            <p>Scheduled serverless tool that analyzes AWS spend, detects idle resources, flags anomalies, and emails daily reports. Built with AWS CDK.</p>
-            <div class="project-tech">
-              <span>AWS CDK</span><span>Lambda</span><span>Cost Explorer</span><span>EventBridge</span><span>Python</span>
+          <div class="art">
+            <div class="orbit">
+              <div class="photo">
+                <img
+                  src="assets/michael-ovbey.png"
+                  width="1121"
+                  height="1403"
+                  alt="Michael Ovbey III"
+                  fetchpriority="high"
+                />
+              </div>
+              <span>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 19a5 5 0 0 1-.6-10 6.5 6.5 0 0 1 12.6 2 4 4 0 0 1-1 8Z" />
+                </svg>
+              </span>
+              <span>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5" />
+                </svg>
+              </span>
+              <span>
+                <svg
+                  class="icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m4 6 6 6-6 6m8 0h8" />
+                </svg>
+              </span>
             </div>
           </div>
-          <i class="fas fa-arrow-right feature-arrow"></i>
-        </a>
-      </div>
-
-      <p class="cert-more"><a href="technical.html">See full technical write-ups &mdash; problem, architecture, and results <i class="fas fa-arrow-right"></i></a></p>
-    </div>
-  </section>
-
-  <!-- FEATURED REVENUE & GROWTH -->
-  <section class="page-section alt">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-chart-line"></i> Featured Revenue &amp; Growth Work</h2>
-
-      <div class="feature-list">
-        <a href="customer-sales.html#revenue" class="feature-item">
-          <div class="feature-item-main">
-            <strong>Outbound Prospecting &amp; Lead Generation (Praxis)</strong>
-            <p>Built lead research workflows, cold outreach sequences, and LinkedIn/email campaigns as part of a selective sales &amp; content marketing program &mdash; core parts of the SDR/BDR workflow.</p>
-            <div class="project-tech">
-              <span>Prospecting</span><span>Lead Research</span><span>Cold Outreach</span><span>CRM</span><span>Funnels</span>
+        </div>
+      </section>
+      <section id="projects" class="wrap block">
+        <div class="row">
+          <h2>Featured projects</h2>
+          <a class="textlink" href="technical.html">
+            All projects
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid projects">
+          <a class="card cost" href="technical.html#cost-optimizer">
+            <img src="assets/finops.svg" alt="" />
+            <span class="eyebrow">FinOps</span>
+            <h3>AWS Cost Optimizer</h3>
+            <p>A daily email that flags spending spikes and estimates savings from idle resources.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>AWS CDK</li>
+              <li>Lambda</li>
+            </ul>
+            <span class="textlink">
+              View case study
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+          <a class="card cloud" href="technical.html#cloud-resume">
+            <img src="assets/cloud.svg" alt="" />
+            <span class="eyebrow">Serverless</span>
+            <h3>Cloud Résumé</h3>
+            <p>This portfolio runs on AWS with automated deployments and a live visitor counter.</p>
+            <ul class="tags">
+              <li>Terraform</li>
+              <li>S3</li>
+              <li>CloudFront</li>
+            </ul>
+            <span class="textlink">
+              View case study
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </section>
+      <section class="wrap block">
+        <div class="row">
+          <h2>Certifications</h2>
+          <a class="textlink" href="certifications.html">
+            All credentials
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <ul class="credentials">
+          <li>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M19 9a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-11 6-1 7 5-3 5 3-1-7m-7-6 2 2 4-4" />
+            </svg>
+            <div>
+              <h3>AWS Certified Solutions Architect – Associate</h3>
+              <p>Amazon Web Services</p>
             </div>
+            <span>Apr 2026</span>
+          </li>
+          <li>
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M19 9a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-11 6-1 7 5-3 5 3-1-7m-7-6 2 2 4-4" />
+            </svg>
+            <div>
+              <h3>AWS Certified Cloud Practitioner</h3>
+              <p>Amazon Web Services</p>
+            </div>
+            <span>Aug 2023</span>
+          </li>
+        </ul>
+      </section>
+      <section class="wrap block">
+        <div class="row">
+          <h2>Customer service &amp; leadership</h2>
+          <a class="textlink" href="customer-sales.html">
+            Customer &amp; sales work
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="list">
+          <div>
+            <h3>Customer support at Walmart</h3>
+            <p>
+              I earned a promotion to in-home delivery within eight months. On my route, I handled delivery
+              issues face to face while keeping the rest of the day on schedule.
+            </p>
           </div>
-          <i class="fas fa-arrow-right feature-arrow"></i>
+          <div>
+            <h3>Shift leadership at QuikTrip</h3>
+            <p>
+              As an assistant manager, I coached teammates, resolved customer issues, and ran overnight
+              operations, including cash audits and inventory checks.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap block closer">
+        <h2>About me</h2>
+        <p>
+          I came to cloud technology through customer service. The part I enjoy most is figuring out what went
+          wrong and explaining the fix to the person who needs it.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="contact.html">
+            Get in touch
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </a>
+          <a class="textlink" href="about.html">
+            More about me
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>Michael Ovbey III</strong>
+          <a href="mailto:michaelovbey@gmail.com">michaelovbey@gmail.com</a>
+        </div>
+        <div class="social">
+          <a href="https://github.com/Movbey" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.11.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.17c0 .3.21.67.79.55A11.5 11.5 0 0 0 12 .8Z"
+              />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/michael-ovbey-iii-3877241b3" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd">
+              <path
+                d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1ZM5 9v10h3V9ZM6.5 4.4a1.8 1.8 0 1 0 .01 3.6 1.8 1.8 0 0 0-.01-3.6ZM10 9v10h3v-5.3c0-2.8 3.5-3 3.5 0V19h3v-6c0-4.5-4.4-5.2-6.5-2.6V9Z"
+              />
+            </svg>
+          </a>
+          <a href="mailto:michaelovbey@gmail.com" aria-label="Email Michael">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2Zm-1 2 9 6 9-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="wrap base">
+        <a href="technical.html#cloud-resume">
+          How I built this site on AWS
+          <svg
+            class="icon"
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 12h16m-7-7 7 7-7 7" />
+          </svg>
         </a>
+        <span hidden>
+          <span id="visitor-count"></span>
+          visits
+        </span>
       </div>
-
-      <p class="cert-more"><a href="customer-sales.html#revenue">See revenue &amp; growth projects <i class="fas fa-arrow-right"></i></a></p>
-    </div>
-  </section>
-
-  <!-- CUSTOMER-FACING SUMMARY -->
-  <section class="page-section">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-handshake"></i> Customer-Facing Experience</h2>
-      <div class="about-card">
-        <p>Experienced in managing high-pressure customer interactions, identifying needs quickly, explaining options clearly, resolving issues, and maintaining relationships in fast-paced environments. I bring that same customer-first approach to technical troubleshooting, onboarding, implementation, and solution discovery.</p>
-      </div>
-      <p class="cert-more"><a href="customer-sales.html">See how this translates to technical customer success <i class="fas fa-arrow-right"></i></a></p>
-    </div>
-  </section>
-
-  <!-- SHORT ABOUT -->
-  <section class="page-section alt">
-    <div class="container">
-      <h2 class="section-title"><i class="fas fa-user"></i> About Me</h2>
-      <div class="about-card">
-        <p>I'm Michael Ovbey, an AWS-certified technical professional based in the Atlanta area. My background combines hands-on cloud and Linux experience with sales, marketing, and customer-facing work. I'm especially interested in roles where technology and people overlap &mdash; cloud support, implementation, solutions engineering, technical customer success, and SaaS sales.</p>
-      </div>
-      <div class="hero-cta" style="justify-content:flex-start; margin-top:1.2rem;">
-        <a href="about.html" class="btn btn-outline"><i class="fas fa-user"></i> Read full About</a>
-        <a href="contact.html" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get in touch</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <p class="visitor-count"><i class="fas fa-eye"></i> <span id="visitor-count">...</span> visitors</p>
-      <p>Built with <i class="fab fa-aws"></i> AWS &middot; S3 &middot; CloudFront &middot; Lambda &middot; DynamoDB &middot; Terraform</p>
-    </div>
-  </footer>
-
-  <script src="js/counter.js"></script>
-  <script src="js/nav.js"></script>
-</body>
+    </footer>
+  </body>
 </html>
