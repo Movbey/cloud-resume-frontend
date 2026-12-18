@@ -464,7 +464,17 @@
   cursor: pointer;
   accent-color: var(--purple);
 }
+#breakeven {
+  margin-top: 24px;
+  padding: 16px 18px;
+  font-size: 0.94rem;
+  color: #e3dbff;
+  background: #211f43;
+  border-radius: 10px;
+  border-left: 3px solid var(--purple);
+}
 #annual {
+  display: block;
   font-size: clamp(2.35rem, 4vw, 3.3rem);
   letter-spacing: -0.045em;
   line-height: 1.26;
@@ -473,6 +483,122 @@
 }
 #annual.loss {
   color: #ffbe90;
+}
+.projection {
+  --line-color: var(--mint);
+  --level: calc(100% - var(--month) * var(--fraction) * 100%);
+  margin: 12px 0 0;
+  font-size: 0.86rem;
+}
+.projection.loss {
+  --line-color: #ffbe90;
+  --level: calc(var(--month) * var(--fraction) * 100%);
+}
+.projection figcaption {
+  display: flex;
+  gap: 4px 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.projection output {
+  color: var(--line-color);
+  font-weight: 680;
+  font-size: 1rem;
+}
+.forecast {
+  position: relative;
+  color: var(--muted);
+  font-size: 0.74rem;
+  margin: 20px 10px 0 68px;
+}
+.plot {
+  height: 105px;
+  position: relative;
+  background: linear-gradient(to bottom, #91afd42b 1px, transparent 1px) 0 0 / 100% 25%;
+  border-bottom: 1px solid #455471;
+}
+.projection.flat .plot {
+  border-bottom: 2px solid var(--line-color);
+}
+.plot span {
+  position: absolute;
+  right: calc(100% + 9px);
+  transform: translateY(-50%);
+}
+#ceiling {
+  top: 0;
+}
+#midpoint {
+  top: 50%;
+}
+#floor {
+  top: 100%;
+}
+.plot svg {
+  display: block;
+  height: 100%;
+  width: 100%;
+  color: var(--line-color);
+  transform-origin: bottom;
+  transform: scaleY(var(--fraction));
+  overflow: visible;
+}
+.loss .plot svg {
+  transform-origin: top;
+  transform: scaleY(calc(-1 * var(--fraction))) translateY(-100%);
+}
+.crosshair {
+  position: absolute;
+  inset: 0 auto 0 calc(var(--month) * 100%);
+  width: 0;
+  border-left: 1px dashed var(--lav);
+}
+.crosshair::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: var(--level);
+  width: 9px;
+  height: 9px;
+  border: 2px solid #101d31;
+  background: var(--line-color);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px var(--line-color);
+}
+#month {
+  display: block;
+  width: calc(100% + 16px);
+  margin: 9px -8px 3px;
+  height: 30px;
+  accent-color: var(--purple);
+  cursor: ew-resize;
+}
+#month:focus-visible {
+  outline-width: 2px;
+  outline-offset: 0;
+  border-radius: 5px;
+}
+.months {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 -9px;
+}
+.months span {
+  width: 18px;
+  text-align: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .plot svg {
+    transition: transform 200ms ease-out;
+  }
+  .crosshair {
+    transition: left 130ms ease-out;
+  }
+  .crosshair::before {
+    transition: top 160ms ease-out;
+  }
 }
 .result dl {
   margin-top: 20px;

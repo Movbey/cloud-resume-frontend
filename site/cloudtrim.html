@@ -30,7 +30,7 @@
     <script defer src="js/counter.js"></script>
     <link rel="stylesheet" href="css/cloudtrim.css" />
     <script defer src="js/cloudtrim-data.js"></script>
-    <script defer src="js/cloudtrim.js"></script>
+    <script defer src="js/cloudtrim.js?v=3"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -570,11 +570,41 @@
                 <output for="price" id="price-out"></output>
                 <input type="range" id="price" min="1" max="999" step="1" value="199" />
               </div>
-            </div>
-            <div class="ct-box result" aria-live="polite">
-              <span class="eyebrow">Potential annual net savings</span>
-              <strong id="annual"></strong>
               <p id="breakeven"></p>
+            </div>
+            <div class="ct-box result">
+              <div aria-live="polite" aria-atomic="true">
+                <span class="eyebrow">Potential annual net savings</span>
+                <strong id="annual"></strong>
+              </div>
+              <figure class="projection">
+                <figcaption>
+                  <label for="month">Net savings through month <span id="horizon">6</span></label>
+                  <output id="running" for="month bill waste price"></output>
+                </figcaption>
+                <div class="forecast">
+                  <div class="plot" aria-hidden="true">
+                    <span id="ceiling"></span>
+                    <span id="midpoint"></span>
+                    <span id="floor"></span>
+                    <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="net-fill" x1="0" y1="0" x2="0" y2="1">
+                          <stop stop-color="currentColor" stop-opacity=".36" />
+                          <stop offset="1" stop-color="currentColor" stop-opacity=".025" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M0 100 100 0V100Z" fill="url(#net-fill)" />
+                      <path d="M0 100 100 0" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke" />
+                    </svg>
+                    <div class="crosshair"></div>
+                  </div>
+                  <input type="range" min="0" max="12" step="1" value="6" id="month" aria-label="Months of projected net savings" />
+                  <div class="months" aria-hidden="true">
+                    <span>0</span><span>3</span><span>6</span><span>9</span><span>12</span>
+                  </div>
+                </div>
+              </figure>
               <dl>
                 <div>
                   <dt>Gross monthly savings</dt>

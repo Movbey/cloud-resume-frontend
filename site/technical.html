@@ -179,28 +179,55 @@
             View repository
           </a>
         </div>
-        <div class="demo">
+        <div class="demo" id="daily-alert">
           <div>
             <span class="eyebrow">Interactive example · Sample data</span>
             <h3>Would this spike trigger an alert?</h3>
             <p>
-              Yesterday’s sample spend was $20. Change today’s amount to test the daily alert threshold of
-              more than 50%.
+              Move the slider to see what happens when spending rises more than 50% above yesterday’s $20.
             </p>
+            <figure class="spending">
+              <figcaption>Daily AWS spend <span>Alert above $30</span></figcaption>
+              <div class="days">
+                <div style="--value: 16"><b>$16</b></div>
+                <div style="--value: 21"><b>$21</b></div>
+                <div style="--value: 18"><b>$18</b></div>
+                <div style="--value: 23"><b>$23</b></div>
+                <div style="--value: 19"><b>$19</b></div>
+                <div style="--value: 20"><b>$20</b></div>
+                <div id="today-bar" class="over" style="--value: 34"><b>$34</b></div>
+              </div>
+              <div class="day-labels"><span>6 days ago</span><span>Today</span></div>
+            </figure>
             <label for="spend">
               Today’s spend
               <output for="spend" id="amount">$34</output>
             </label>
             <input id="spend" type="range" min="0" max="60" step="1" value="34" />
           </div>
-          <div class="report" aria-live="polite">
-            <p>Daily report preview</p>
+          <div class="report" aria-live="polite" aria-atomic="true">
+            <div class="mail-heading">
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              >
+                <path d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2ZM3 6l9 7 9-7" />
+              </svg>
+              Simulated email
+            </div>
+            <p>AWS Cost Optimizer · Daily report</p>
+            <span id="verdict" class="alert">Alert triggered</span>
             <strong id="change">+70% since yesterday</strong>
-            <span id="verdict">Alert triggered</span>
+            <p id="delta">Today’s spend is $4 above the $30 threshold.</p>
             <p id="guidance">Check the service breakdown to see which cost increased.</p>
           </div>
         </div>
-        <script defer src="js/example.js"></script>
+        <script defer src="js/example.js?v=2"></script>
         <h3>Implementation &amp; technical decisions</h3>
         <p>
           EventBridge runs a Python Lambda function each morning. It reads Cost Explorer and checks EC2, RDS,
@@ -331,7 +358,7 @@
           runs tests before applying infrastructure changes. Both use GitHub OIDC for temporary AWS
           credentials.
         </p>
-        <h3>What I learned while troubleshooting</h3>
+        <h3 id="deployment">What I learned while troubleshooting</h3>
         <p>
           A failed deployment exposed two different problems. A Python import path blocked the tests, and the
           workflow needed the correct IAM policy scope. Working through the logs helped me separate an

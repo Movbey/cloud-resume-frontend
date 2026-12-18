@@ -27,6 +27,7 @@
     <link rel="stylesheet" href="css/motion.css" />
     <script defer src="js/nav.js"></script>
     <script defer src="js/motion.js"></script>
+    <script defer src="js/timeline.js"></script>
     <script defer src="js/counter.js"></script>
   </head>
   <body>
@@ -98,11 +99,15 @@
         <div class="wrap">
           <span class="eyebrow">Background</span>
           <h1>Work experience</h1>
-          <p>Customer service, hospitality, logistics, and shift leadership in metro Atlanta.</p>
+          <p>
+            I’ve led overnight shifts, managed a delivery route, and helped guests choose a wine.
+            Expand a skill to see how I’d use it in cloud support.
+          </p>
         </div>
       </div>
       <div class="wrap history">
-        <article>
+        <div class="track" aria-hidden="true"></div>
+        <article id="server">
           <div>
             <span>Dec 2025 – Present</span>
             <span>Full time</span>
@@ -114,9 +119,17 @@
               Guide guests through menu selections and wine pairings. Coordinate with kitchen and bar staff to
               keep service on time across multiple tables.
             </p>
+            <details>
+              <summary>Asking the right questions</summary>
+              <p>
+                Before suggesting a wine, I ask what the guest likes and what they ordered. I’d start a cloud
+                cost review the same way, by asking what the team needs to keep running before suggesting a
+                cut.
+              </p>
+            </details>
           </div>
         </article>
-        <article>
+        <article id="delivery">
           <div>
             <span>Mar 2024 – Aug 2025</span>
             <span>Full time</span>
@@ -128,9 +141,16 @@
               Earned a promotion within eight months. Managed a daily delivery route independently, resolved
               problems on site, and adapted to staffing shortages.
             </p>
+            <details>
+              <summary>Owning a support issue</summary>
+              <p>
+                When something went wrong on my route, I was the person at the door. On a support ticket,
+                I’d explain what I know, what I’ll try next, and when I’ll follow up.
+              </p>
+            </details>
           </div>
         </article>
-        <article>
+        <article id="grocery">
           <div>
             <span>Jul 2023 – Mar 2024</span>
             <span>Full time</span>
@@ -139,9 +159,16 @@
             <h2>OGP Associate</h2>
             <strong>Walmart · Woodstock, GA</strong>
             <p>Fulfilled online grocery orders and worked with teammates to reduce processing delays.</p>
+            <details>
+              <summary>Finding the bottleneck</summary>
+              <p>
+                When a grocery order runs late, it helps to know where it got stuck. When my portfolio
+                deployment failed, I used the logs to separate a Python import error from an AWS permissions issue.
+              </p>
+            </details>
           </div>
         </article>
-        <article>
+        <article id="leadership">
           <div>
             <span>Jun 2022 – Jun 2023</span>
             <span>Full time</span>
@@ -153,9 +180,16 @@
               Ran overnight shifts, coached team members, handled customer concerns, and managed inventory,
               food preparation, and cash audits.
             </p>
+            <details>
+              <summary>Prioritizing under pressure</summary>
+              <p>
+                A customer concern, a new teammate’s question, and a cash audit can all compete for attention.
+                On a support team, I’d use customer impact and urgency to decide what needs attention first.
+              </p>
+            </details>
           </div>
         </article>
-        <article>
+        <article id="server-assistant">
           <div>
             <span>Aug 2020 – Jan 2021</span>
             <span>Part time</span>
@@ -167,9 +201,17 @@
               Coordinated food delivery with servers and kitchen staff and helped open and close the
               restaurant.
             </p>
+            <details>
+              <summary>Making a clear handoff</summary>
+              <p>
+                Getting dishes to the right table depends on good communication between the kitchen and the
+                floor. In a technical handoff, I’d include what happened, what I tested, and who owns the next
+                step.
+              </p>
+            </details>
           </div>
         </article>
-        <article>
+        <article id="team-member">
           <div>
             <span>Jun 2017 – Sep 2019</span>
             <span>Part time</span>
@@ -181,6 +223,13 @@
               Took orders and worked with the drive-through and front counter teams to serve customers
               efficiently.
             </p>
+            <details>
+              <summary>Confirming the request</summary>
+              <p>
+                In a busy drive-through, a quick check can catch a misunderstanding early. In support, I’d
+                repeat the problem in my own words and check that I understood the customer’s goal.
+              </p>
+            </details>
           </div>
         </article>
       </div>

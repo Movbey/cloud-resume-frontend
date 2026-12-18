@@ -1,11 +1,23 @@
 // An illustrative version of the daily threshold rule. No AWS calls.
 const slider = document.getElementById("spend");
 const verdict = document.getElementById("verdict");
+const bar = document.getElementById("today-bar");
 function showExample() {
   const today = slider.valueAsNumber;
   const yesterday = 20;
   const change = Math.round(((today - yesterday) * 100) / yesterday);
-  const alert = change > 50;
+  const threshold = yesterday * 1.5;
+  const alert = today > threshold;
+  bar.style.setProperty("--value", today);
+  bar.classList.toggle("over", alert);
+  bar.querySelector("b").textContent = "$" + today;
+  document.getElementById("delta").textContent =
+    today === threshold
+      ? "Today’s spend is exactly at the $30 threshold."
+      : "Today’s spend is $" +
+        Math.abs(today - threshold) +
+        (alert ? " above" : " below") +
+        " the $30 threshold.";
 
   document.getElementById("amount").textContent = "$" + today;
   slider.setAttribute("aria-valuetext", today + " dollars");

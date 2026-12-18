@@ -237,6 +237,33 @@
     }
   };
 
+  const chart = document.querySelector(".projection");
+  const month = $("month");
+  let monthlyNet = 0;
+  function inspectMonth() {
+    const n = month.valueAsNumber;
+    const total = dollars(n === 0 ? 0 : monthlyNet * n);
+    chart.style.setProperty("--month", n / 12);
+    write("horizon", n);
+    write("running", total);
+    month.setAttribute("aria-valuetext", "Month " + n + ", " + total + " net");
+  }
+  function project(net) {
+    monthlyNet = net;
+    const annual = net * 12;
+    // Round up to readable ticks, keeping zero on the chart for either sign.
+    const scale =
+      [1000, 2500, 5000, 10000, 25000, 50000, 100000, 200000].find((tick) => tick >= Math.abs(annual)) ??
+      Math.abs(annual);
+    chart.classList.toggle("loss", net < 0);
+    chart.classList.toggle("flat", net === 0);
+    chart.style.setProperty("--fraction", Math.abs(annual) / scale);
+    write("ceiling", dollars(net < 0 ? 0 : scale));
+    write("midpoint", dollars(net < 0 ? -scale / 2 : scale / 2));
+    write("floor", dollars(net < 0 ? -scale : 0));
+    inspectMonth();
+  }
+  month.addEventListener("input", inspectMonth);
   function scenario() {
     const bill = $("bill").valueAsNumber,
       waste = $("waste").valueAsNumber,
@@ -261,6 +288,7 @@
     write("net", dollars(net));
     write("annual", dollars(net * 12));
     $("annual").classList.toggle("loss", net < 0);
+    project(net);
     write("return", ((net * 100) / fee).toLocaleString("en-US", { maximumFractionDigits: 1 }) + "%");
     write(
       "breakeven",
@@ -275,6 +303,7 @@
     $("bill").value = prospects[active].spend;
     $("waste").value = 12;
     $("price").value = 199;
+    month.value = 6;
     scenario();
   }
   list(".controls input").forEach((el) => (el.oninput = scenario));
