@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#49c9ff" stop-opacity=".83"/>
+      <stop offset="1" stop-color="#3681ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="node">
+      <circle r="14" fill="url(#light)"/>
+      <circle r="3" fill="#a9edff"/>
+    </g>
+    <circle id="point" r="2.4" fill="#61aaff"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#4a98ff" opacity=".43" d="M8 157 94 195 181 148 134 71 73 103 94 195 38 249 123 294 181 148 264 209 123 294 162 389 47 433 103 501 162 389 239 438 265 354 123 294 47 433M134 71 258 32 317 95 181 148M239 438 344 491 408 415 525 470 598 405 702 459 669 339 598 405 539 313 669 339 736 272 620 232 669 339 782 385 736 272 757 139 620 232 651 122 757 139 697 30 651 122 568 63 546 166 620 232M568 63 469 8 434 109 317 95"/>
+    <path stroke="#59c6ff" opacity=".7" d="M38 249 94 195 181 148 258 32M123 294 162 389 265 354M469 8 568 63 651 122 620 232 736 272M525 470 598 405 669 339 782 385"/>
+    <path stroke="#6aaaff" opacity=".5" stroke-dasharray="2 7" d="M73 103 181 148 123 294 239 438M546 166 651 122 736 272 598 405M669 339 757 139"/>
+  </g>
+  <use href="#node" x="181" y="148"/>
+  <use href="#node" x="123" y="294"/>
+  <use href="#node" x="239" y="438"/>
+  <use href="#node" x="568" y="63"/>
+  <use href="#node" x="651" y="122"/>
+  <use href="#node" x="669" y="339"/>
+  <use href="#node" x="598" y="405"/>
+  <use href="#point" x="134" y="71"/>
+  <use href="#point" x="94" y="195"/>
+  <use href="#point" x="162" y="389"/>
+  <use href="#point" x="258" y="32"/>
+  <use href="#point" x="317" y="95"/>
+  <use href="#point" x="525" y="470"/>
+  <use href="#point" x="620" y="232"/>
+  <use href="#point" x="736" y="272"/>
+  <use href="#point" x="757" y="139"/>
+  <use href="#point" x="702" y="459"/>
+  <use href="#point" x="546" y="166"/>
+</svg>

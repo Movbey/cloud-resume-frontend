@@ -1,0 +1,290 @@
+/* Shared artwork, also visible on static and reduced-motion pages. */
+.art::before,
+.intro::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: min(172%, 800px);
+  aspect-ratio: 800 / 520;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  background: url("../assets/network.svg") center / contain no-repeat;
+  mask-image: radial-gradient(ellipse closest-side, black 55%, transparent);
+  opacity: 0.67;
+}
+.intro::before {
+  left: 84%;
+  width: min(60vw, 820px);
+  opacity: 0.5;
+  mask-image: radial-gradient(ellipse closest-side, black 32%, transparent);
+}
+nav .contact[aria-current] {
+  border-color: #74baff;
+  background: #163761;
+}
+.nav-line {
+  display: none;
+}
+@media (max-width: 730px) {
+  .art::before {
+    width: min(130vw, 530px);
+    opacity: 0.52;
+  }
+  .intro::before {
+    width: 105vw;
+    left: 95%;
+    opacity: 0.24;
+  }
+}
+
+@keyframes lift-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes drift {
+  50% {
+    translate: 0 -10%;
+  }
+}
+@keyframes available {
+  50% {
+    box-shadow:
+      0 0 0 7px #3dddd20b,
+      0 0 19px #30fabaad;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0.25;
+  }
+}
+@keyframes page-in {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Native page changes preserve ordinary links, downloads and browser history. */
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-group(*) {
+    animation-duration: 210ms;
+    animation-timing-function: ease-out;
+  }
+  ::view-transition {
+    background: var(--bg);
+  }
+  ::view-transition-old(root) {
+    animation: page-in 210ms ease-in-out reverse both;
+  }
+  ::view-transition-new(root) {
+    animation: page-in 210ms ease-in-out both;
+  }
+  header {
+    view-transition-name: site-header;
+  }
+  html:not(:has(.ct)) {
+    scroll-behavior: smooth;
+  }
+  .pitch > *,
+  .intro .wrap,
+  .ct-pitch,
+  .bio > div {
+    animation: lift-in 460ms cubic-bezier(0.2, 0.72, 0.28, 1) backwards;
+  }
+  .pitch h1 {
+    animation-delay: 45ms;
+  }
+  .pitch .role {
+    animation-delay: 90ms;
+  }
+  .pitch .lead {
+    animation-delay: 135ms;
+  }
+  .pitch .actions {
+    animation-delay: 180ms;
+  }
+  .pitch .social {
+    animation-delay: 225ms;
+  }
+  .art,
+  .ct-hero .campaign-art,
+  .bio img {
+    animation: appear 540ms ease-out;
+  }
+  .status span:first-child::before {
+    animation: available 2.4s ease-in-out 2;
+  }
+  .orbit span {
+    animation: drift 4s ease-in-out;
+    transition:
+      scale 240ms,
+      rotate 240ms,
+      box-shadow 240ms,
+      border-color 240ms;
+  }
+  .orbit span:nth-of-type(2) {
+    animation-delay: 350ms;
+  }
+  .orbit span:nth-of-type(3) {
+    animation-delay: 700ms;
+  }
+  .reveal {
+    animation: lift-in 430ms ease-out;
+  }
+  .ct .tab-panel:not([hidden]),
+  nav details[open] div,
+  .toggle[aria-expanded="true"] + #links {
+    animation: appear 190ms ease-out;
+  }
+  .btn,
+  .contacts a,
+  .files a,
+  .social a,
+  .brand {
+    transition:
+      background-color 180ms,
+      border-color 180ms,
+      color 180ms,
+      box-shadow 180ms,
+      translate 180ms;
+  }
+  .btn .icon,
+  .textlink .icon,
+  .contacts .icon,
+  .files .icon,
+  .steps .icon,
+  .base .icon,
+  summary .icon {
+    transition: transform 200ms ease-out;
+  }
+  .btn:active {
+    translate: 0 1px;
+  }
+}
+
+@media (min-width: 881px) and (prefers-reduced-motion: no-preference) {
+  #links {
+    position: relative;
+  }
+  #links:has(.nav-line) > [aria-current]::after,
+  #links:has(.nav-line) .current summary::after {
+    content: none;
+  }
+  .nav-line {
+    display: block;
+    position: absolute;
+    pointer-events: none;
+    left: 0;
+    bottom: 2px;
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #438dff, #79dcff);
+    box-shadow: 0 1px 9px #499eff80;
+    view-transition-name: active-link;
+    transition:
+      width 230ms ease,
+      transform 230ms ease,
+      opacity 150ms;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .orbit:hover span {
+    animation-iteration-count: infinite;
+    border-color: #66bcff;
+    box-shadow:
+      0 4px 26px #2687ff66,
+      inset 0 1px 2px #94c5ff52;
+  }
+  .orbit span:hover {
+    scale: 1.12;
+    rotate: -6deg;
+  }
+  .orbit span:nth-of-type(2):hover {
+    rotate: 6deg;
+  }
+  .art::before,
+  .intro::before {
+    transform: translate(var(--shift-x, 0px), var(--shift-y, 0px));
+    transition:
+      transform 450ms ease-out,
+      opacity 350ms;
+  }
+  .hero:hover .art::before {
+    opacity: 0.93;
+  }
+  .intro:hover::before {
+    opacity: 0.7;
+  }
+  .ct-promo {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .hero::after,
+  .intro::after,
+  .card::after,
+  .ct-promo::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(
+      circle 270px at var(--light-x) var(--light-y),
+      var(--glow, #398aff26),
+      transparent
+    );
+    transition: opacity 240ms;
+  }
+  .cost {
+    --glow: #27ecc320;
+  }
+  .ct-promo {
+    --glow: #966bff30;
+  }
+  :is(.hero, .intro, .card, .ct-promo):hover::after {
+    opacity: 1;
+  }
+
+  :is(.btn, .contacts a, .files a, .brand):hover:not(:active) {
+    translate: 0 -2px;
+    box-shadow:
+      0 6px 22px #2078f036,
+      inset 0 0 12px #63b5ff0a;
+  }
+  .btn.primary:hover:not(:active) {
+    box-shadow: 0 6px 26px #247aff61;
+  }
+  .social a:hover {
+    translate: 0 -3px;
+  }
+  :is(a.textlink, .card, .ct-promo, .base a):hover .icon,
+  .steps button:last-child:enabled:hover .icon {
+    transform: translateX(4px);
+  }
+  .steps button:first-child:enabled:hover .icon {
+    transform: translateX(-4px);
+  }
+  .btn:is([href="#projects"], [download]):hover .icon,
+  .files a:hover .icon {
+    transform: translateY(3px);
+  }
+  .btn:is([href^="contact.html"], [href^="https://dev.to"]):hover .icon,
+  .contacts a:hover .icon:last-child,
+  .diagram a:hover .icon {
+    transform: translate(2px, -2px);
+  }
+}
