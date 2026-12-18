@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 325" fill="none">
+<defs>
+  <linearGradient id="plane" x2=".3" y2="1"><stop stop-color="#eaffff"/><stop offset="1" stop-color="#44edce"/></linearGradient>
+</defs>
+<g stroke-linejoin="round"><path d="m325 55 93-30-35 83-15-35Z" fill="url(#plane)" stroke="#b9fff5" stroke-width="2"/><path d="m368 73-7 24-4-30 61-42Z" fill="#12b5af"/><path d="m361 97 13-10-6-14Z" fill="#008b9b"/></g>
+</svg>
